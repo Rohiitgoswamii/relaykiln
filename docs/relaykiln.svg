@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="248" viewBox="0 0 1040 248" role="img" aria-labelledby="title desc">
+<title id="title">RelayKiln</title><desc id="desc">An order exception workflow with parallel evidence, policy, and human review.</desc>
+<defs><linearGradient id="bg"><stop stop-color="#101422"/><stop offset="1" stop-color="#221831"/></linearGradient><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#ac9eec" opacity=".16"/></pattern></defs>
+<rect width="1040" height="248" rx="24" fill="url(#bg)"/><rect width="1040" height="248" rx="24" fill="url(#dots)"/>
+<g font-family="monospace"><text x="48" y="59" fill="#edaa82" font-size="15" letter-spacing="3">ORDER OPERATIONS / WORKFLOW ENGINE</text><text x="45" y="132" fill="#fff4e9" font-size="68" font-weight="bold">RelayKiln</text><text x="48" y="176" fill="#cfc6f4" font-size="19">Evidence first. Approval on record.</text><text x="48" y="213" fill="#9a95af" font-size="13">PYTHON  /  SQLITE  /  OPTIONAL GROQ</text></g>
+<g fill="none" stroke-width="2" stroke-linecap="round"><path stroke="#9188c0" d="M657 124h35l36-42h44m-80 42 36 42h44m0-84 46 42h45m-91 42 46-42"/><path stroke="#edaa82" d="M864 124h88"/></g>
+<g fill="#bfafff"><circle cx="657" cy="124" r="8"/><circle cx="772" cy="82" r="8"/><circle cx="772" cy="166" r="8"/></g><circle cx="864" cy="124" r="11" fill="#edaa82"/><circle cx="952" cy="124" r="9" fill="#fff4e9"/><circle cx="864" cy="124" r="22" fill="none" stroke="#edaa82" opacity=".35"/>
+</svg>
